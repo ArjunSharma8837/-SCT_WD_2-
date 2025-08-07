@@ -1,0 +1,67 @@
+* {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+      background: #282c34;
+      color: #ffffff;
+    }
+
+    .container {
+      text-align: center;
+      padding: 20px;
+      background: #3c4049;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      width: 90%;
+      max-width: 400px;
+    }
+
+    .time {
+      font-size: 3em;
+      margin: 20px 0;
+    }
+
+    .buttons {
+      margin: 15px 0;
+    }
+
+    .buttons button {
+      margin: 5px;
+      padding: 10px 15px;
+      font-size: 1em;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    button.start { background-color: #4CAF50; color: white; }
+    button.pause { background-color: #f44336; color: white; }
+    button.reset { background-color: #555; color: white; }
+    button.lap   { background-color: #2196F3; color: white; }
+
+    button:hover {
+      opacity: 0.8;
+    }
+
+    .laps {
+      margin-top: 20px;
+      text-align: left;
+      max-height: 150px;
+      overflow-y: auto;
+    }
+
+    .laps p {
+      margin: 5px;
+      background: #444;
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
